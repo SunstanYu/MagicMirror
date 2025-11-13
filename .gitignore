@@ -1,6 +1,11 @@
 # 排除 GPT 测试文件（包含 API key）
 Gpt_npl_test.py
 
+# 敏感信息文件
+valid-meridian-477720-a7-35a952ac4296.json
+*.json
+!voice_model/**/*.json
+
 # Python 缓存文件
 __pycache__/
 *.py[cod]
