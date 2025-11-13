@@ -1,0 +1,18 @@
+﻿{
+    "python.analysis.typeCheckingMode": "basic",
+    "python.analysis.autoImportCompletions": true,
+    "python.analysis.completeFunctionParens": true,
+    "python.analysis.completion.type": "default",
+    "editor.quickSuggestions": {
+        "other": true,
+        "comments": false,
+        "strings": true
+    },
+    "editor.quickSuggestionsDelay": 0,
+    "editor.suggestOnTriggerCharacters": true,
+    "editor.suggest.maxVisibleSuggestions": 12,
+    "editor.suggest.showWords": true,
+    "editor.suggest.showVariables": true,
+    "editor.suggest.showFunctions": true,
+    "editor.suggest.showClasses": true
+}
